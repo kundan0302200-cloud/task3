@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    padding: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: aqua; */
+    height: 86vh;
+    gap: 200px;
+    padding: 20px;
+    position: relative;
+}
+
+.left-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 100px;
+}
+
+.left-inputs input {
+    padding: 15px 40px;
+    outline: none;
+    border-radius: 10px;
+    border: none;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.left-inputs input:hover {
+    transform: scale(0.96);
+}
+
+.left-inputs button {
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: none;
+    font-size: large;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.left-inputs button:hover {
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    ;
+}
+
+.left-inputs select {
+    padding: 10px 10px;
+    font-weight: 500;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.left-inputs select option {
+    padding: 10px 10px;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+#events option {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+.right img {
+    width: 380px;
+    height: 380px;
+    border-radius: 100%;
+    animation: bgShadaow 2s ease-out alternate-reverse infinite;
+}
+
+@keyframes bgShadaow {
+    from {
+        box-shadow: 0 0 10px white;
+    }
+    to {
+        box-shadow: 0 0 20px white;
+    }
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+}
+
+.left-texts {
+    position: absolute;
+    top: 80px;
+}
